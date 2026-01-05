@@ -1,0 +1,21 @@
+[submodule "Rustlings"]
+	path = Rustlings
+	url = https://github.com/kabir-fx/Rustlings.git
+[submodule "Rust-guessing-game"]
+	path = Rust-guessing-game
+	url = https://github.com/kabir-fx/Rust-guessing-game.git
+[submodule "Rust-cli-search-tool"]
+	path = Rust-cli-search-tool
+	url = https://github.com/kabir-fx/Rust-cli-search-tool.git
+[submodule "Native-rust-web-server"]
+	path = Native-rust-web-server
+	url = https://github.com/kabir-fx/Native-rust-web-server.git
+[submodule "Elysium-fall"]
+	path = Elysium-fall
+	url = https://github.com/kabir-fx/Elysium-fall.git
+[submodule "Rust-New-Project-Template"]
+	path = Rust-New-Project-Template
+	url = https://github.com/kabir-fx/Rust-New-Project-Template.git
+[submodule "Solana-Playground"]
+	path = Solana-Playground
+	url = https://github.com/kabir-fx/Solana-Playground.git
